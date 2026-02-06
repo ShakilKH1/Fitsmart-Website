@@ -1,0 +1,201 @@
+/* ======================================================
+   FITSMART STYLESHEET — DARK FITNESS THEME
+
+   DESIGN INTENT:
+   - Dark colour scheme chosen for modern fitness aesthetic
+   - Blue accents for energy, performance, and clarity
+   - Flexbox used for layout control and responsiveness
+   - All visual styling is controlled in this single file
+====================================================== */
+
+/* ---------------- COLOUR PALETTE ---------------- */
+:root {
+    --black: #0b0f14;
+    --dark-blue: #0f172a;
+    --navy: #111827;
+    --steel-blue: #1f2937;
+    --electric-blue: #38bdf8;
+    --cyan-accent: #67e8f9;
+    --light-grey: #e5e7eb;
+    --white: #ffffff;
+}
+
+/* ---------------- GLOBAL RESET ---------------- */
+
+* {
+    box-sizing: border-box;
+}
+
+/* ---------------- BODY BASE STYLES ---------------- */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--black);
+    color: var(--light-grey);
+}
+
+/* ---------------- WRAPPER ---------------- */
+
+#wrapper {
+    width: 1200px;
+    margin: 0 auto;
+    background-color: var(--dark-blue);
+}
+
+/* ---------------- HEADINGS ---------------- */
+
+h1 {
+    font-size: 3em;
+    color: var(--electric-blue);
+    margin: 0;
+}
+
+h2 {
+    font-size: 1.8em;
+    color: var(--cyan-accent);
+}
+
+/* ---------------- LINKS ---------------- */
+
+a {
+    color: var(--electric-blue);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ---------------- HEADER ---------------- */
+
+header {
+    background: linear-gradient(to right, #0b0f14, #0f172a);
+    padding: 40px;
+    text-align: center;
+    border-bottom: 2px solid var(--electric-blue);
+}
+
+header img {
+    max-width: 180px;
+}
+
+/* ---------------- NAVIGATION ---------------- */
+
+nav {
+    background-color: var(--navy);
+    padding: 15px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+}
+
+nav a {
+    color: var(--light-grey);
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: var(--electric-blue);
+    color: var(--black);
+}
+
+/* ---------------- MAIN LAYOUT ---------------- */
+
+main {
+    display: flex;
+    gap: 25px;
+    padding: 30px;
+}
+
+/* ---------------- ARTICLES ---------------- */
+
+article {
+    flex: 3;
+    background-color: var(--steel-blue);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* ---------------- SECTIONS ---------------- */
+
+section {
+    margin-bottom: 25px;
+}
+
+/* ---------------- IMAGES ---------------- */
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* ---------------- SIDEBAR ---------------- */
+
+aside {
+    flex: 1;
+    background-color: var(--navy);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* ---------------- BLOCKQUOTE ---------------- */
+
+blockquote {
+    background-color: #020617;
+    padding: 15px;
+    border-left: 5px solid var(--electric-blue);
+    font-style: italic;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer {
+    background-color: #020617;
+    color: var(--light-grey);
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-top: 2px solid var(--electric-blue);
+}
+
+/* ---------------- BUTTONS ---------------- */
+
+button,
+.button {
+    background-color: var(--electric-blue);
+    color: var(--black);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+button:hover,
+.button:hover {
+    background-color: var(--cyan-accent);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media (max-width: 1200px) {
+    #wrapper {
+        width: 100%;
+    }
+
+    main {
+        flex-direction: column;
+    }
+}
